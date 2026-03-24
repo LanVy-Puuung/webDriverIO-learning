@@ -1,0 +1,4 @@
+{
+  "using": "xpath",
+  "value": ".//*[@aria-labelledby=(//*[normalize-space(text()) = \" Thêm mới\"]/@id)] | .//*[@aria-describedby=(//*[normalize-space(text()) = \" Thêm mới\"]/@id)] | .//*[@aria-label = \" Thêm mới\"] | .//input[@id = (//label[normalize-space() = \" Thêm mới\"]/@for)] | .//textarea[@id = (//label[normalize-space() = \" Thêm mới\"]/@for)] | .//input[ancestor::label[normalize-space(text()) = \" Thêm mới\"]] | .//textarea[ancestor::label[normalize-space(text()) = \" Thêm mới\"]] | .//input[@placeholder=\" Thêm mới\"] | .//textarea[@placeholder=\" Thêm mới\"] | .//input[@aria-placeholder=\" Thêm mới\"] | .//textarea[@aria-placeholder=\" Thêm mới\"] | .//*[not(self::label)][@title=\" Thêm mới\"] | .//img[@alt=\" Thêm mới\"] | .//*[not(self::label)][normalize-space(text()) = \" Thêm mới\"]"
+}
