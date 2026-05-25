@@ -7,9 +7,9 @@ describe("Create Album", () => {
     await expect(browser).toHaveUrl("https://quanly.xms.vn/auth/login?lang=vi");
     // Fill thông tin
     await browser.$("aria/Tên đăng nhập").doubleClick();
-    await browser.$("aria/Tên đăng nhập").setValue("ncttest1");
+    await browser.$("aria/Tên đăng nhập").setValue("nct");
     await browser.$("aria/Mật khẩu quản trị").doubleClick();
-    await browser.$("aria/Mật khẩu quản trị").setValue("123456");
+    await browser.$("aria/Mật khẩu quản trị").setValue("a");
     // Click nút đăng nhập
     await browser.$("div button").click();
 
